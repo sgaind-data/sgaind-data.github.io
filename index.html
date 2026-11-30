@@ -876,7 +876,7 @@ button, select, input { font: inherit; color: inherit; }
 
       <dl class="record" aria-label="Profile record">
         <div><dt>Based in</dt><dd>USA, open to relocation</dd></div>
-        <div><dt>Current roles</dt><dd>Generative AI Engineer, Think Round Inc. · GenAI Associate, Innodata</dd></div>
+        <div><dt>Current role</dt><dd>Generative AI Engineer, Think Round Inc.</dd></div>
         <div><dt>Graduate degree</dt><dd>M.S. Advanced Data Analytics (AI) + MBA, Business Analytics, University of North Texas</dd></div>
         <div><dt>Research</dt><dd>First author, “Speech Emotion Recognition Using LSTM” (2023)</dd></div>
       </dl>
@@ -907,7 +907,7 @@ button, select, input { font: inherit; color: inherit; }
   <section class="sec experience" id="experience" aria-labelledby="exp-h" data-label="Experience">
     <div class="sec__head">
       <h2 id="exp-h">Experience</h2>
-      <p class="sec__sub">Three roles across GenAI engineering, LLM training data, and financial data services.</p>
+      <p class="sec__sub">Two roles across GenAI engineering and financial data services.</p>
     </div>
 
     <ol class="strata">
@@ -922,31 +922,12 @@ button, select, input { font: inherit; color: inherit; }
         </div>
         <div class="stratum__body">
           <ul class="stratum__list">
-            <li>Made release decisions evidence-based for 2 GenAI chatbots (80% overall pass rate, 100% on safety and hallucination checks across 11 evaluators) by building a Python eval framework pairing rule-based metrics with LLM-as-a-judge.</li>
-            <li>Isolated citation and exact-match accuracy as the top gaps (60% vs. 100% for faithfulness) by analyzing per-evaluator results.</li>
-            <li>Grounded FAQ answers at 0.96 faithfulness by curating versioned documents into a vector-search RAG pipeline with citations.</li>
-            <li>Ran 4 AI agents across 4 LLM providers on one backend by contributing to a plugin-based LangGraph orchestrator with PII guardrails.</li>
+            <li>Made release decisions evidence-based for 2 GenAI chatbots (80% overall pass rate, 100% on safety and hallucination checks across 11 evaluators) by building a Python evaluation framework that pairs rule-based metrics with LLM-as-a-judge scoring.</li>
+            <li>Isolated citation and exact-match accuracy as the top quality gaps (60% pass rate vs. 100% for faithfulness and retrieval) by analyzing per-evaluator results from offline test runs, and turned them into prioritized fixes and release criteria.</li>
+            <li>Grounded FAQ answers in approved documents at 0.96 average faithfulness by curating and versioning source content in a vector-search RAG pipeline with source citations and an "I don't know" human-handoff path.</li>
+            <li>Ran 4 specialized AI agents across 4 LLM providers on one backend by contributing to a plugin-based LangGraph multi-agent orchestrator with typed request schemas and guardrails (content filtering, PII redaction, rate limiting).</li>
           </ul>
           <ul class="tags" aria-label="Tools and practices named in this role"><li>Python</li><li>LLM-as-a-Judge</li><li>RAG</li><li>Vector Search</li><li>LangGraph</li><li>PII Guardrails</li></ul>
-        </div>
-      </li>
-
-      <li class="stratum" id="role-innodata">
-        <div class="stratum__meta">
-          <p class="stratum__when">Nov 2026 to present</p>
-        </div>
-        <div class="stratum__lead">
-          <h3 class="stratum__title">Generative AI Associate, Data Annotation</h3>
-          <p class="stratum__org">Innodata</p>
-          <p class="stratum__kpi"><b>SFT &amp; RLHF</b> training data for frontier AI clients</p>
-        </div>
-        <div class="stratum__body">
-          <ul class="stratum__list">
-            <li>Evaluate and rank LLM outputs for accuracy, reasoning, safety and instruction-following against client rubrics.</li>
-            <li>Write and refine prompts and rewrite model responses to create high-quality supervised fine-tuning (SFT) and RLHF training data.</li>
-            <li>Annotate text data for frontier AI clients, flagging hallucinations, factual errors and policy violations.</li>
-          </ul>
-          <ul class="tags" aria-label="Practices named in this role"><li>LLM Evaluation</li><li>Prompt Engineering</li><li>SFT Data</li><li>RLHF Data</li><li>Annotation</li></ul>
         </div>
       </li>
 
@@ -962,12 +943,13 @@ button, select, input { font: inherit; color: inherit; }
         <div class="stratum__body">
           <p class="stratum__group">Fair Lending Analytics · Power BI, Snowflake, SQL</p>
           <ul class="stratum__list">
-            <li>Cut Power BI dashboard refresh times ~30% by engineering 10+ optimized SQL views and data models over millions of financial records in the Snowflake data warehouse, versioned in Git.</li>
+            <li>Cut Power BI dashboard refresh times ~30% and sped up regulatory reporting by engineering 10+ optimized SQL views and data models over millions of financial records in the Snowflake data warehouse, versioned in Git.</li>
             <li>Kept every figure identical across a light/dark theme rollout for 20+ Power BI dashboards by rebuilding DAX measures and reconciling values to source, and resolved tester-reported defects in daily Scrum with compliance stakeholders.</li>
           </ul>
           <p class="stratum__group">Regulatory Data Automation · Python, Azure</p>
           <ul class="stratum__list">
             <li>Eliminated ~1,600 hours of manual work a year (10 people × 4 weeks) by building Azure pipelines with Python that collect U.S. Treasury and regulatory data from 100+ sources and store it automatically.</li>
+            <li>Made yearly data collection on-time and consistent across all 100+ sources by automating stakeholder data requests through scheduled emails and building reusable ingestion pipelines with built-in validation.</li>
           </ul>
           <ul class="tags" aria-label="Tools named in this role"><li>Snowflake</li><li>SQL</li><li>Power BI</li><li>DAX</li><li>Python</li><li>Azure</li><li>Git</li><li>Scrum</li></ul>
         </div>
@@ -1074,7 +1056,7 @@ button, select, input { font: inherit; color: inherit; }
       <div class="alloy__row">
         <h3>GenAI and LLMs</h3>
         <ul class="chips">
-          <li data-used="Think Round, MetricMedic">RAG</li><li data-used="Think Round">Agentic AI &amp; Multi-Agent Systems (LangGraph)</li><li data-used="MetricMedic">LangChain</li><li data-used="MetricMedic">MCP &amp; Tool Calling</li><li data-used="Innodata">Prompt Engineering</li><li data-used="Think Round, AgentOps Lakehouse">LLM-as-a-Judge</li><li data-used="MetricMedic">RAGAS</li><li data-used="MetricMedic">Langfuse</li><li data-used="Think Round">Guardrails</li><li data-used="Think Round, MetricMedic">Vector Search (FAISS)</li><li data-used="AgentOps Lakehouse">Text-to-SQL</li><li data-used="Innodata">SFT/RLHF Data</li>
+          <li data-used="Think Round, MetricMedic">RAG</li><li data-used="Think Round">Agentic AI &amp; Multi-Agent Systems (LangGraph)</li><li data-used="MetricMedic">LangChain</li><li data-used="MetricMedic">MCP &amp; Tool Calling</li><li data-used="Think Round">Prompt Engineering</li><li data-used="Think Round, AgentOps Lakehouse">LLM-as-a-Judge</li><li data-used="MetricMedic">RAGAS</li><li data-used="MetricMedic">Langfuse</li><li data-used="Think Round">Guardrails</li><li data-used="Think Round, MetricMedic">Vector Search (FAISS)</li><li data-used="AgentOps Lakehouse">Text-to-SQL</li>
         </ul>
       </div>
       <div class="alloy__row">
@@ -1412,11 +1394,11 @@ button, select, input { font: inherit; color: inherit; }
      sentence it comes from; `hl` is the text highlighted in that line.
      ====================================================================== */
   // Résumé sentences that hold the figures below (`hl` is highlighted inside `line`)
-  const L_EVAL = "Made release decisions evidence-based for 2 GenAI chatbots (80% overall pass rate, 100% on safety and hallucination checks across 11 evaluators) by building a Python eval framework pairing rule-based metrics with LLM-as-a-judge.";
-  const L_GAP = "Isolated citation and exact-match accuracy as the top gaps (60% vs. 100% for faithfulness) by analyzing per-evaluator results.";
-  const L_RAG = "Grounded FAQ answers at 0.96 faithfulness by curating versioned documents into a vector-search RAG pipeline with citations.";
-  const L_AGENT = "Ran 4 AI agents across 4 LLM providers on one backend by contributing to a plugin-based LangGraph orchestrator with PII guardrails.";
-  const L_PBI = "Cut Power BI dashboard refresh times ~30% by engineering 10+ optimized SQL views and data models over millions of financial records in the Snowflake data warehouse, versioned in Git.";
+  const L_EVAL = "Made release decisions evidence-based for 2 GenAI chatbots (80% overall pass rate, 100% on safety and hallucination checks across 11 evaluators) by building a Python evaluation framework that pairs rule-based metrics with LLM-as-a-judge scoring.";
+  const L_GAP = "Isolated citation and exact-match accuracy as the top quality gaps (60% pass rate vs. 100% for faithfulness and retrieval) by analyzing per-evaluator results from offline test runs, and turned them into prioritized fixes and release criteria.";
+  const L_RAG = "Grounded FAQ answers in approved documents at 0.96 average faithfulness by curating and versioning source content in a vector-search RAG pipeline with source citations and an \"I don't know\" human-handoff path.";
+  const L_AGENT = "Ran 4 specialized AI agents across 4 LLM providers on one backend by contributing to a plugin-based LangGraph multi-agent orchestrator with typed request schemas and guardrails (content filtering, PII redaction, rate limiting).";
+  const L_PBI = "Cut Power BI dashboard refresh times ~30% and sped up regulatory reporting by engineering 10+ optimized SQL views and data models over millions of financial records in the Snowflake data warehouse, versioned in Git.";
   const L_THEME = "Kept every figure identical across a light/dark theme rollout for 20+ Power BI dashboards by rebuilding DAX measures and reconciling values to source.";
   const L_AZ = "Eliminated ~1,600 hours of manual work a year (10 people × 4 weeks) by building Azure pipelines with Python that collect U.S. Treasury and regulatory data from 100+ sources and store it automatically.";
   const L_MM1 = "Delivered a production-style RAG service scoring 0.746 faithfulness and 83.8% hit@3 on a 37-question golden dataset by refactoring MetricMedic into a LangChain chain served as a FastAPI REST API in Docker.";
@@ -1438,8 +1420,8 @@ button, select, input { font: inherit; color: inherit; }
     { source: "Work", org: TR, metric: "Pass rate on safety and hallucination checks", value: "100%", kind: "Rate", line: L_EVAL, hl: "100% on safety and hallucination checks" },
     { source: "Work", org: TR, metric: "Evaluators in the framework", value: "11", kind: "Count", line: L_EVAL, hl: "11 evaluators" },
     { source: "Work", org: TR, metric: "Citation and exact-match accuracy (top gap)", value: "60%", kind: "Rate", line: L_GAP, hl: "60%" },
-    { source: "Work", org: TR, metric: "RAG faithfulness on FAQ answers", value: "0.96", kind: "Score", line: L_RAG, hl: "0.96 faithfulness" },
-    { source: "Work", org: TR, metric: "AI agents on one backend", value: "4", kind: "Count", line: L_AGENT, hl: "4 AI agents" },
+    { source: "Work", org: TR, metric: "RAG faithfulness on FAQ answers", value: "0.96", kind: "Score", line: L_RAG, hl: "0.96 average faithfulness" },
+    { source: "Work", org: TR, metric: "AI agents on one backend", value: "4", kind: "Count", line: L_AGENT, hl: "4 specialized AI agents" },
     { source: "Work", org: TR, metric: "LLM providers orchestrated", value: "4", kind: "Count", line: L_AGENT, hl: "4 LLM providers" },
     { source: "Work", org: CR, metric: "Power BI refresh time reduction", value: "~30%", kind: "Rate", line: L_PBI, hl: "~30%" },
     { source: "Work", org: CR, metric: "Optimized SQL views and data models", value: "10+", kind: "Count", line: L_PBI, hl: "10+ optimized SQL views" },
